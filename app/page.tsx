@@ -1,6 +1,7 @@
+import React from "react";
 import type { CSSProperties, SVGProps } from "react";
 
-type IconComponent = (props: SVGProps<SVGSVGElement>) => JSX.Element;
+type IconComponent = (props: SVGProps<SVGSVGElement>) => React.ReactElement;
 
 type DoodleCard = {
   title: string;
