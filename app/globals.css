@@ -57,6 +57,33 @@ body {
   }
 }
 
+@keyframes wiggle {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(2deg);
+  }
+}
+
+@keyframes breeze {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-10px) scale(1.02);
+  }
+}
+
+@keyframes scribble {
+  0%, 100% {
+    transform: rotate(var(--scribble-rotate, 0deg)) scale(1);
+  }
+  50% {
+    transform: rotate(calc(var(--scribble-rotate, 0deg) + 4deg)) scale(1.04);
+  }
+}
+
 .animate-gradient {
   background-size: 200% 200%;
   animation: gradient 8s ease infinite;
@@ -68,4 +95,16 @@ body {
 
 .animate-pulse-slow {
   animation: pulse-slow 3s ease-in-out infinite;
+}
+
+.animate-wiggle {
+  animation: wiggle 4.5s ease-in-out infinite;
+}
+
+.animate-breeze {
+  animation: breeze 5s ease-in-out infinite;
+}
+
+.animate-scribble {
+  animation: scribble 6s ease-in-out infinite;
 }
